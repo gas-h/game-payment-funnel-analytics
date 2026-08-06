@@ -1,0 +1,3 @@
+experiment_group,users,payers,conversion_rate
+Control,2454,298,0.12143439282803586
+Treatment,2546,310,0.12175962293794187
